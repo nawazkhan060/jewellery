@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shining Gold | Jewelry Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    .social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: linear-gradient(to right, #f4d160, #d4af37);
+  color: #111;
+  padding: 0.7rem 1.4rem;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.social-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #f4d160;
+}
+
+.social-btn i {
+  font-size: 1.2rem;
+}
+
+.social-btn i.fa-instagram {
+  color: #e1306c;
+}
+
+.social-btn i.fa-youtube {
+  color: #ff0000;
+}
+
+.social-btn i.fa-facebook-f {
+  color: #1877f2;
+}
+
+    :root {
+      --main-bg: #111111;
+      --gold: #d4af37;
+      --light-gold: #f5d67b;
+      --text-light: #f8f8f8;
+      --btn-color: #f4d160;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      --glass-bg: rgba(255, 255, 255, 0.05);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: var(--main-bg);
+      color: var(--text-light);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Cinzel", serif;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      transition: all 0.4s ease;
+      border-bottom: 1px solid #333;
+    }
+
+    .logo {
+      font-size: 2rem;
+      color: var(--gold);
+      font-family: "Cinzel", serif;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      margin: 0 1.2rem;
+      font-weight: 600;
+      font-size: 1rem;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--gold);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .hero-simple {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8rem 2rem 6rem;
+      background: url('/ankitha-v-rao-7x43SdGqXx4-unsplash.jpg') no-repeat center center/cover;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-simple::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    .hero-simple h1 {
+      font-size: 3.2rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .hero-simple p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      color: #e4e4e4;
+      backdrop-filter: blur(2px);
+      padding: 1rem;
+      border-radius: 10px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .btn {
+      background: var(--btn-color);
+      color: #111;
+      padding: 0.8rem 1.6rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      font-size: 1rem;
+      margin-top: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn:hover {
+      background: var(--gold);
+      transform: scale(1.05);
+    }
+
+    .about-section {
+      padding: 5rem 2rem;
+      background: #1c1c1c;
+      text-align: center;
+    }
+
+    .about-section h3 {
+      color: var(--gold);
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-section p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #ddd;
+    }
+
+    .featured {
+      padding: 5rem 2rem;
+      text-align: center;
+      background: #161616;
+    }
+
+    .product-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+
+    .product-card {
+      background: var(--glass-bg);
+      padding: 1rem;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 260px;
+      color: var(--text-light);
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .product-card h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--light-gold);
+    }
+
+    .product-card p {
+      margin: 0.3rem 0;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #1a1a1a;
+      padding: 2rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-top: 3rem;
+      border-top: 1px solid #333;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 0.5rem;
+      }
+
+      .hero-simple h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">💍 Shining Gold</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero-simple">
+    <h1>Elevate Your Elegance</h1>
+    <p>Step into a world where tradition meets modern luxury. Discover handcrafted jewelry that defines grace and timeless beauty.</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  <section class="about-section">
+    <h3>About Shining Gold</h3>
+    <p>Jewelry is more than an accessory—it's a story. At Shining Gold, each piece is crafted with cultural richness and timeless elegance. Celebrate life, beauty, and milestones with grace that shines through generations.</p>
+  </section>
+
+  <section class="featured">
+    <h3 style="font-size: 1.8rem; color: var(--gold);">🌸 Featured Collection 🌸</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="/mahbod-akhzami-02_FBgbCxYY-unsplash.jpg" alt="Gold Necklace" />
+        <h4>Royal Gold Necklace</h4>
+        <p>₹12,999</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+      <div class="product-card">
+        <img src="/mahbod-akhzami-02_FBgbCxYY-unsplash.jpg" alt="Diamond Ring" />
+        <h4>Rose Diamond Ring</h4>
+        <p>₹19,999</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+      <div class="product-card">
+        <img src="/mahbod-akhzami-02_FBgbCxYY-unsplash.jpg" alt="Gold Necklace" />
+        <h4>Royal Gold Necklace</h4>
+        <p>₹12,999</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+      <div class="product-card">
+        <img src="/mahbod-akhzami-02_FBgbCxYY-unsplash.jpg" alt="Diamond Ring" />
+        <h4>Rose Diamond Ring</h4>
+        <p>₹19,999</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="social-buttons">
+  <a href="https://www.instagram.com/shininggold" target="_blank" class="social-btn">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+  <a href="https://www.youtube.com/@shininggold" target="_blank" class="social-btn">
+    <i class="fab fa-youtube"></i> YouTube
+  </a>
+  <a href="https://www.facebook.com/shininggold" target="_blank" class="social-btn">
+    <i class="fab fa-facebook-f"></i> Facebook
+  </a>
+</div>
+
+
+    <p>© 2025 Shining Gold Jewelry. Crafted with 💖 in India.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
